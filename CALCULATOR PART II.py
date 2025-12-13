@@ -16,19 +16,19 @@ def subtraction():
     print("------SUBTRACTION-------")
     num1 = calculator("enter first number: ")
     num2 = calculator("enter second number: ")
-    print(f"= {num1 + num2}")
+    print(f"= {num1 - num2}")
 
 def multiplication():
     print("-------MULTIPLICATION--------")
     num1 = calculator("enter first number: ")
     num2 = calculator("enter second number: ")
-    print(f"=", num1 + num2) # can also use without braces
+    print(f"=", num1 * num2) # can also use without braces
 
 def division():
     print("---------DIVISION----------")
     num1 = calculator("enter first number: ")
     num2 = calculator("enter second number: ")
-    print(f"=", num1 + num2) # same as multiplication
+    print(f"=", num1 / num2) # same as multiplication
 
 while True:
 
@@ -40,7 +40,7 @@ while True:
 
     print("'q' or 'quit' to quit the program.")
 
-    calcu = input("enter which of the operator you want to use: ")
+    calcu = input("enter which of the operator you want to use: ").lower()
     if calcu == 'addition' or calcu == 'a':
         addition() # usage from the function addition
     if calcu == 'subtraction' or calcu == 's':
@@ -49,4 +49,5 @@ while True:
         multiplication()
     if calcu == 'divisiong' or calcu == 'd':
         division()
+
 
