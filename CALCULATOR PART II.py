@@ -28,7 +28,11 @@ def division():
     print("---------DIVISION----------")
     num1 = calculator("enter first number: ")
     num2 = calculator("enter second number: ")
-    print(f"=", num1 / num2) # same as multiplication
+    
+    try:
+        print(f"=", num1 / num2)
+    except ZeroDivisionError:
+        print("can't be divided by 0")
 
 while True:
 
@@ -49,6 +53,7 @@ while True:
         multiplication()
     elif calcu == 'divisiong' or calcu == 'd':
         division()
+
 
 
 
