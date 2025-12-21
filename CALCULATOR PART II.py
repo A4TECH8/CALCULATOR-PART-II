@@ -51,8 +51,13 @@ while True:
         subtraction()
     elif calcu == 'multiplication' or calcu == 'm':
         multiplication()
-    elif calcu == 'divisiong' or calcu == 'd':
+    elif calcu == 'division' or calcu == 'd':
         division()
+    elif calcu == 'q':
+        break
+    else:
+        print("ERROR! not in the selection")
+
 
 
 
