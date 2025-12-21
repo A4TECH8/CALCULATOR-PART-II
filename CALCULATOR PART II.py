@@ -43,11 +43,12 @@ while True:
     calcu = input("enter which of the operator you want to use: ").lower()
     if calcu == 'addition' or calcu == 'a':
         addition() # usage from the function addition
-    if calcu == 'subtraction' or calcu == 's':
+    elif calcu == 'subtraction' or calcu == 's':
         subtraction()
-    if calcu == 'multiplication' or calcu == 'm':
+    elif calcu == 'multiplication' or calcu == 'm':
         multiplication()
-    if calcu == 'divisiong' or calcu == 'd':
+    elif calcu == 'divisiong' or calcu == 'd':
         division()
+
 
 
